@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Super Claude Bros</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrapper">
+    <div id="hud">
+      <div class="hud-item">
+        <span class="hud-label">SCORE</span>
+        <span id="score-display">000000</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">COINS</span>
+        <span id="coin-display">×00</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">WORLD</span>
+        <span>1-1</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">LIVES</span>
+        <span id="lives-display">♥ 3</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">TIME</span>
+        <span id="timer-display">300</span>
+      </div>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="overlay" class="hidden">
+      <div id="overlay-box">
+        <h1 id="overlay-title">SUPER CLAUDE BROS</h1>
+        <p id="overlay-sub">WORLD 1-1</p>
+        <div id="overlay-controls">
+          <div class="ctrl-row"><kbd>← →</kbd> Move</div>
+          <div class="ctrl-row"><kbd>Space</kbd> / <kbd>↑</kbd> Jump</div>
+          <div class="ctrl-row"><kbd>R</kbd> Restart</div>
+        </div>
+        <button id="start-btn">▶ START GAME</button>
+      </div>
+    </div>
+
+    <div id="mobile-controls">
+      <button class="mob-btn" id="btn-left">◀</button>
+      <button class="mob-btn" id="btn-jump">▲</button>
+      <button class="mob-btn" id="btn-right">▶</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
